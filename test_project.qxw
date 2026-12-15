@@ -1,0 +1,548 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE Workspace>
+<Workspace xmlns="http://www.qlcplus.org/Workspace" CurrentWindow="FIXANDFUNC">
+ <Creator>
+  <Name>Q Light Controller Plus</Name>
+  <Version>5.3.1</Version>
+  <Author>sam</Author>
+ </Creator>
+ <Engine>
+  <InputOutputMap>
+   <BeatGenerator BeatType="Internal" BPM="120"/>
+   <NetworkServer Type="Native" AutoStart="False" Name="QLC+_C0A8586F" Password=""/>
+   <Universe Name="Universe 1" ID="0"/>
+   <Universe Name="Universe 2" ID="1"/>
+   <Universe Name="Universe 3" ID="2"/>
+   <Universe Name="Universe 4" ID="3"/>
+  </InputOutputMap>
+  <Fixture>
+   <Manufacturer>Vari-Lite</Manufacturer>
+   <Model>VL3000 Spot</Model>
+   <Mode>Standard</Mode>
+   <ID>0</ID>
+   <Name>VL3000 Spot [1]</Name>
+   <Universe>0</Universe>
+   <Address>0</Address>
+   <Channels>28</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Vari-Lite</Manufacturer>
+   <Model>VL3000 Spot</Model>
+   <Mode>Standard</Mode>
+   <ID>1</ID>
+   <Name>VL3000 Spot [2]</Name>
+   <Universe>0</Universe>
+   <Address>28</Address>
+   <Channels>28</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Vari-Lite</Manufacturer>
+   <Model>VL3000 Spot</Model>
+   <Mode>Standard</Mode>
+   <ID>2</ID>
+   <Name>VL3000 Spot [3]</Name>
+   <Universe>0</Universe>
+   <Address>56</Address>
+   <Channels>28</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Vari-Lite</Manufacturer>
+   <Model>VL3000 Spot</Model>
+   <Mode>Standard</Mode>
+   <ID>3</ID>
+   <Name>VL3000 Spot [4]</Name>
+   <Universe>0</Universe>
+   <Address>84</Address>
+   <Channels>28</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Vari-Lite</Manufacturer>
+   <Model>VL3000 Spot</Model>
+   <Mode>Standard</Mode>
+   <ID>4</ID>
+   <Name>VL3000 Spot [5]</Name>
+   <Universe>0</Universe>
+   <Address>112</Address>
+   <Channels>28</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Vari-Lite</Manufacturer>
+   <Model>VL3000 Spot</Model>
+   <Mode>Standard</Mode>
+   <ID>5</ID>
+   <Name>VL3000 Spot [6]</Name>
+   <Universe>0</Universe>
+   <Address>140</Address>
+   <Channels>28</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Vari-Lite</Manufacturer>
+   <Model>VL3000 Spot</Model>
+   <Mode>Standard</Mode>
+   <ID>6</ID>
+   <Name>VL3000 Spot [7]</Name>
+   <Universe>0</Universe>
+   <Address>168</Address>
+   <Channels>28</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Vari-Lite</Manufacturer>
+   <Model>VL3000 Spot</Model>
+   <Mode>Standard</Mode>
+   <ID>7</ID>
+   <Name>VL3000 Spot [8]</Name>
+   <Universe>0</Universe>
+   <Address>196</Address>
+   <Channels>28</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Clay Paky</Manufacturer>
+   <Model>Sharpy</Model>
+   <Mode>Standard</Mode>
+   <ID>8</ID>
+   <Name>Sharpy [9]</Name>
+   <Universe>0</Universe>
+   <Address>249</Address>
+   <Channels>16</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Clay Paky</Manufacturer>
+   <Model>Sharpy</Model>
+   <Mode>Standard</Mode>
+   <ID>9</ID>
+   <Name>Sharpy [10]</Name>
+   <Universe>0</Universe>
+   <Address>265</Address>
+   <Channels>16</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Clay Paky</Manufacturer>
+   <Model>Sharpy</Model>
+   <Mode>Standard</Mode>
+   <ID>10</ID>
+   <Name>Sharpy [11]</Name>
+   <Universe>0</Universe>
+   <Address>281</Address>
+   <Channels>16</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Clay Paky</Manufacturer>
+   <Model>Sharpy</Model>
+   <Mode>Standard</Mode>
+   <ID>11</ID>
+   <Name>Sharpy [12]</Name>
+   <Universe>0</Universe>
+   <Address>297</Address>
+   <Channels>16</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Clay Paky</Manufacturer>
+   <Model>Sharpy</Model>
+   <Mode>Standard</Mode>
+   <ID>12</ID>
+   <Name>Sharpy [13]</Name>
+   <Universe>0</Universe>
+   <Address>313</Address>
+   <Channels>16</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Clay Paky</Manufacturer>
+   <Model>Sharpy</Model>
+   <Mode>Standard</Mode>
+   <ID>13</ID>
+   <Name>Sharpy [14]</Name>
+   <Universe>0</Universe>
+   <Address>329</Address>
+   <Channels>16</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Clay Paky</Manufacturer>
+   <Model>Sharpy</Model>
+   <Mode>Standard</Mode>
+   <ID>14</ID>
+   <Name>Sharpy [15]</Name>
+   <Universe>0</Universe>
+   <Address>345</Address>
+   <Channels>16</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Clay Paky</Manufacturer>
+   <Model>Sharpy</Model>
+   <Mode>Standard</Mode>
+   <ID>15</ID>
+   <Name>Sharpy [16]</Name>
+   <Universe>0</Universe>
+   <Address>361</Address>
+   <Channels>16</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Clay Paky</Manufacturer>
+   <Model>Sharpy</Model>
+   <Mode>Standard</Mode>
+   <ID>16</ID>
+   <Name>Sharpy [17]</Name>
+   <Universe>0</Universe>
+   <Address>377</Address>
+   <Channels>16</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Clay Paky</Manufacturer>
+   <Model>Sharpy</Model>
+   <Mode>Standard</Mode>
+   <ID>17</ID>
+   <Name>Sharpy [18]</Name>
+   <Universe>0</Universe>
+   <Address>393</Address>
+   <Channels>16</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic RGB</Model>
+   <Mode>RGB Dimmer</Mode>
+   <ID>31</ID>
+   <Name>Generic RGB [32]</Name>
+   <Universe>0</Universe>
+   <Address>419</Address>
+   <Channels>4</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic RGB</Model>
+   <Mode>RGB Dimmer</Mode>
+   <ID>32</ID>
+   <Name>Generic RGB [33]</Name>
+   <Universe>0</Universe>
+   <Address>423</Address>
+   <Channels>4</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic RGB</Model>
+   <Mode>RGB Dimmer</Mode>
+   <ID>33</ID>
+   <Name>Generic RGB [34]</Name>
+   <Universe>0</Universe>
+   <Address>427</Address>
+   <Channels>4</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic RGB</Model>
+   <Mode>RGB Dimmer</Mode>
+   <ID>34</ID>
+   <Name>Generic RGB [35]</Name>
+   <Universe>0</Universe>
+   <Address>431</Address>
+   <Channels>4</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic RGB</Model>
+   <Mode>RGB Dimmer</Mode>
+   <ID>35</ID>
+   <Name>Generic RGB [36]</Name>
+   <Universe>0</Universe>
+   <Address>435</Address>
+   <Channels>4</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic RGB</Model>
+   <Mode>RGB Dimmer</Mode>
+   <ID>36</ID>
+   <Name>Generic RGB [37]</Name>
+   <Universe>0</Universe>
+   <Address>439</Address>
+   <Channels>4</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic RGB</Model>
+   <Mode>RGB Dimmer</Mode>
+   <ID>37</ID>
+   <Name>Generic RGB [38]</Name>
+   <Universe>0</Universe>
+   <Address>443</Address>
+   <Channels>4</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic RGB</Model>
+   <Mode>RGB Dimmer</Mode>
+   <ID>38</ID>
+   <Name>Generic RGB [39]</Name>
+   <Universe>0</Universe>
+   <Address>447</Address>
+   <Channels>4</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic RGB</Model>
+   <Mode>RGB Dimmer</Mode>
+   <ID>39</ID>
+   <Name>Generic RGB [40]</Name>
+   <Universe>0</Universe>
+   <Address>451</Address>
+   <Channels>4</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>American DJ</Manufacturer>
+   <Model>FREQ 16 Strobe</Model>
+   <Mode>18 Channels</Mode>
+   <ID>45</ID>
+   <Name>FREQ 16 Strobe [46]</Name>
+   <Universe>1</Universe>
+   <Address>0</Address>
+   <Channels>18</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>American DJ</Manufacturer>
+   <Model>FREQ 16 Strobe</Model>
+   <Mode>18 Channels</Mode>
+   <ID>46</ID>
+   <Name>FREQ 16 Strobe [47]</Name>
+   <Universe>1</Universe>
+   <Address>24</Address>
+   <Channels>18</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>American DJ</Manufacturer>
+   <Model>FREQ 16 Strobe</Model>
+   <Mode>18 Channels</Mode>
+   <ID>47</ID>
+   <Name>FREQ 16 Strobe [48]</Name>
+   <Universe>1</Universe>
+   <Address>48</Address>
+   <Channels>18</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>American DJ</Manufacturer>
+   <Model>FREQ 16 Strobe</Model>
+   <Mode>18 Channels</Mode>
+   <ID>48</ID>
+   <Name>FREQ 16 Strobe [49]</Name>
+   <Universe>1</Universe>
+   <Address>72</Address>
+   <Channels>18</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>American DJ</Manufacturer>
+   <Model>FREQ 16 Strobe</Model>
+   <Mode>18 Channels</Mode>
+   <ID>49</ID>
+   <Name>FREQ 16 Strobe [50]</Name>
+   <Universe>1</Universe>
+   <Address>96</Address>
+   <Channels>18</Channels>
+  </Fixture>
+  <FixtureGroup ID="0">
+   <Name>Back group</Name>
+   <Size X="8" Y="1"/>
+   <Head X="0" Y="0" Fixture="0">0</Head>
+   <Head X="1" Y="0" Fixture="1">0</Head>
+   <Head X="2" Y="0" Fixture="2">0</Head>
+   <Head X="3" Y="0" Fixture="3">0</Head>
+   <Head X="4" Y="0" Fixture="4">0</Head>
+   <Head X="5" Y="0" Fixture="5">0</Head>
+   <Head X="6" Y="0" Fixture="6">0</Head>
+   <Head X="7" Y="0" Fixture="7">0</Head>
+  </FixtureGroup>
+  <FixtureGroup ID="1">
+   <Name>Sharpy group</Name>
+   <Size X="10" Y="1"/>
+   <Head X="0" Y="0" Fixture="8">0</Head>
+   <Head X="1" Y="0" Fixture="9">0</Head>
+   <Head X="2" Y="0" Fixture="12">0</Head>
+   <Head X="3" Y="0" Fixture="13">0</Head>
+   <Head X="4" Y="0" Fixture="14">0</Head>
+   <Head X="5" Y="0" Fixture="15">0</Head>
+   <Head X="6" Y="0" Fixture="16">0</Head>
+   <Head X="7" Y="0" Fixture="17">0</Head>
+   <Head X="8" Y="0" Fixture="10">0</Head>
+   <Head X="9" Y="0" Fixture="11">0</Head>
+  </FixtureGroup>
+  <FixtureGroup ID="2">
+   <Name>PAR group</Name>
+   <Size X="9" Y="1"/>
+   <Head X="0" Y="0" Fixture="31">0</Head>
+   <Head X="1" Y="0" Fixture="32">0</Head>
+   <Head X="2" Y="0" Fixture="35">0</Head>
+   <Head X="3" Y="0" Fixture="36">0</Head>
+   <Head X="4" Y="0" Fixture="37">0</Head>
+   <Head X="5" Y="0" Fixture="38">0</Head>
+   <Head X="6" Y="0" Fixture="39">0</Head>
+   <Head X="7" Y="0" Fixture="33">0</Head>
+   <Head X="8" Y="0" Fixture="34">0</Head>
+  </FixtureGroup>
+  <FixtureGroup ID="3">
+   <Name>Strobe group</Name>
+   <Size X="16" Y="5"/>
+   <Head X="0" Y="0" Fixture="45">0</Head>
+   <Head X="1" Y="0" Fixture="45">1</Head>
+   <Head X="2" Y="0" Fixture="45">2</Head>
+   <Head X="3" Y="0" Fixture="45">3</Head>
+   <Head X="4" Y="0" Fixture="45">4</Head>
+   <Head X="5" Y="0" Fixture="45">5</Head>
+   <Head X="6" Y="0" Fixture="45">6</Head>
+   <Head X="7" Y="0" Fixture="45">7</Head>
+   <Head X="8" Y="0" Fixture="45">8</Head>
+   <Head X="9" Y="0" Fixture="45">9</Head>
+   <Head X="10" Y="0" Fixture="45">10</Head>
+   <Head X="11" Y="0" Fixture="45">11</Head>
+   <Head X="12" Y="0" Fixture="45">12</Head>
+   <Head X="13" Y="0" Fixture="45">13</Head>
+   <Head X="14" Y="0" Fixture="45">14</Head>
+   <Head X="15" Y="0" Fixture="45">15</Head>
+   <Head X="0" Y="1" Fixture="46">0</Head>
+   <Head X="1" Y="1" Fixture="46">1</Head>
+   <Head X="2" Y="1" Fixture="46">2</Head>
+   <Head X="3" Y="1" Fixture="46">3</Head>
+   <Head X="4" Y="1" Fixture="46">4</Head>
+   <Head X="5" Y="1" Fixture="46">5</Head>
+   <Head X="6" Y="1" Fixture="46">6</Head>
+   <Head X="7" Y="1" Fixture="46">7</Head>
+   <Head X="8" Y="1" Fixture="46">8</Head>
+   <Head X="9" Y="1" Fixture="46">9</Head>
+   <Head X="10" Y="1" Fixture="46">10</Head>
+   <Head X="11" Y="1" Fixture="46">11</Head>
+   <Head X="12" Y="1" Fixture="46">12</Head>
+   <Head X="13" Y="1" Fixture="46">13</Head>
+   <Head X="14" Y="1" Fixture="46">14</Head>
+   <Head X="15" Y="1" Fixture="46">15</Head>
+   <Head X="0" Y="2" Fixture="47">0</Head>
+   <Head X="1" Y="2" Fixture="47">1</Head>
+   <Head X="2" Y="2" Fixture="47">2</Head>
+   <Head X="3" Y="2" Fixture="47">3</Head>
+   <Head X="4" Y="2" Fixture="47">4</Head>
+   <Head X="5" Y="2" Fixture="47">5</Head>
+   <Head X="6" Y="2" Fixture="47">6</Head>
+   <Head X="7" Y="2" Fixture="47">7</Head>
+   <Head X="8" Y="2" Fixture="47">8</Head>
+   <Head X="9" Y="2" Fixture="47">9</Head>
+   <Head X="10" Y="2" Fixture="47">10</Head>
+   <Head X="11" Y="2" Fixture="47">11</Head>
+   <Head X="12" Y="2" Fixture="47">12</Head>
+   <Head X="13" Y="2" Fixture="47">13</Head>
+   <Head X="14" Y="2" Fixture="47">14</Head>
+   <Head X="15" Y="2" Fixture="47">15</Head>
+   <Head X="0" Y="3" Fixture="48">0</Head>
+   <Head X="1" Y="3" Fixture="48">1</Head>
+   <Head X="2" Y="3" Fixture="48">2</Head>
+   <Head X="3" Y="3" Fixture="48">3</Head>
+   <Head X="4" Y="3" Fixture="48">4</Head>
+   <Head X="5" Y="3" Fixture="48">5</Head>
+   <Head X="6" Y="3" Fixture="48">6</Head>
+   <Head X="7" Y="3" Fixture="48">7</Head>
+   <Head X="8" Y="3" Fixture="48">8</Head>
+   <Head X="9" Y="3" Fixture="48">9</Head>
+   <Head X="10" Y="3" Fixture="48">10</Head>
+   <Head X="11" Y="3" Fixture="48">11</Head>
+   <Head X="12" Y="3" Fixture="48">12</Head>
+   <Head X="13" Y="3" Fixture="48">13</Head>
+   <Head X="14" Y="3" Fixture="48">14</Head>
+   <Head X="15" Y="3" Fixture="48">15</Head>
+   <Head X="0" Y="4" Fixture="49">0</Head>
+   <Head X="1" Y="4" Fixture="49">1</Head>
+   <Head X="2" Y="4" Fixture="49">2</Head>
+   <Head X="3" Y="4" Fixture="49">3</Head>
+   <Head X="4" Y="4" Fixture="49">4</Head>
+   <Head X="5" Y="4" Fixture="49">5</Head>
+   <Head X="6" Y="4" Fixture="49">6</Head>
+   <Head X="7" Y="4" Fixture="49">7</Head>
+   <Head X="8" Y="4" Fixture="49">8</Head>
+   <Head X="9" Y="4" Fixture="49">9</Head>
+   <Head X="10" Y="4" Fixture="49">10</Head>
+   <Head X="11" Y="4" Fixture="49">11</Head>
+   <Head X="12" Y="4" Fixture="49">12</Head>
+   <Head X="13" Y="4" Fixture="49">13</Head>
+   <Head X="14" Y="4" Fixture="49">14</Head>
+   <Head X="15" Y="4" Fixture="49">15</Head>
+  </FixtureGroup>
+  <Monitor DisplayMode="0" ShowLabels="0">
+   <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
+   <ChannelStyle>0</ChannelStyle>
+   <ValueStyle>0</ValueStyle>
+   <Grid Width="8" Height="4" Depth="6" Units="0" POV="1"/>
+   <StageItem>2</StageItem>
+   <FxItem ID="0" XPos="1167.84" YPos="3584.74" ZPos="-237.551"/>
+   <FxItem ID="1" XPos="1919.42" YPos="3584.74" ZPos="-237.551"/>
+   <FxItem ID="2" XPos="2671" YPos="3584.74" ZPos="-237.551"/>
+   <FxItem ID="3" XPos="3422.58" YPos="3584.74" ZPos="-237.551"/>
+   <FxItem ID="4" XPos="4174.16" YPos="3584.74" ZPos="-237.551"/>
+   <FxItem ID="5" XPos="4925.74" YPos="3584.74" ZPos="-237.551"/>
+   <FxItem ID="6" XPos="5677.32" YPos="3584.74" ZPos="-237.551"/>
+   <FxItem ID="7" XPos="6428.9" YPos="3584.74" ZPos="-237.551"/>
+   <FxItem ID="8" XPos="-453.172" YPos="3584.74" ZPos="1233.65"/>
+   <FxItem ID="9" XPos="-453.172" YPos="3584.74" ZPos="3607.67"/>
+   <FxItem ID="10" XPos="8056.17" YPos="3584.74" ZPos="1326.45"/>
+   <FxItem ID="11" XPos="8056.17" YPos="3584.74" ZPos="3607.67"/>
+   <FxItem ID="12" XPos="1017.08" YPos="3584.74" ZPos="6048.62"/>
+   <FxItem ID="13" XPos="2127.67" YPos="3584.74" ZPos="6048.62"/>
+   <FxItem ID="14" XPos="3238.25" YPos="3584.74" ZPos="6048.62"/>
+   <FxItem ID="15" XPos="4348.84" YPos="3584.74" ZPos="6048.62"/>
+   <FxItem ID="16" XPos="5459.42" YPos="3584.74" ZPos="6048.62"/>
+   <FxItem ID="17" XPos="6570.01" YPos="3584.74" ZPos="6048.62"/>
+   <FxItem ID="31" XPos="-317.901" YPos="3720.54" ZPos="2460.66"/>
+   <FxItem ID="32" XPos="-317.901" YPos="3720.54" ZPos="4733.75"/>
+   <FxItem ID="33" XPos="8056.17" YPos="3720.54" ZPos="2507.06"/>
+   <FxItem ID="34" XPos="8056.17" YPos="3720.54" ZPos="4733.75"/>
+   <FxItem ID="35" XPos="1649.87" YPos="3720.54" ZPos="6048.62"/>
+   <FxItem ID="36" XPos="2760.46" YPos="3703.16" ZPos="6048.62"/>
+   <FxItem ID="37" XPos="3871.04" YPos="3703.16" ZPos="6048.62"/>
+   <FxItem ID="38" XPos="4981.63" YPos="3703.16" ZPos="6048.62"/>
+   <FxItem ID="39" XPos="6092.21" YPos="3703.16" ZPos="6048.62"/>
+   <FxItem ID="45" XPos="-528.31" YPos="4356.22" ZPos="6447.79"/>
+   <FxItem ID="46" XPos="1485.87" YPos="4356.22" ZPos="6447.79"/>
+   <FxItem ID="47" XPos="3500.06" YPos="4356.22" ZPos="6447.79"/>
+   <FxItem ID="48" XPos="5514.24" YPos="4356.22" ZPos="6447.79"/>
+   <FxItem ID="49" XPos="7528.42" YPos="4356.22" ZPos="6447.79"/>
+   <LightEmitter Res="moving_head.dae" XPos="0" YPos="-0.258688" ZPos="-1.0764e-07"/>
+  </Monitor>
+ </Engine>
+ <VirtualConsole>
+  <Frame Caption="Страница 1">
+   <Appearance>
+    <Font>Roboto Condensed,16,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
+   </Appearance>
+   <WindowState Visible="True" X="0" Y="0" Width="1920" Height="1080"/>
+   <AllowResize>False</AllowResize>
+   <ShowHeader>False</ShowHeader>
+   <ShowEnableButton>True</ShowEnableButton>
+   <Collapsed>False</Collapsed>
+   <Disabled>False</Disabled>
+  </Frame>
+  <Frame Caption="Страница 2">
+   <Appearance>
+    <Font>Roboto Condensed,16,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
+   </Appearance>
+   <WindowState Visible="True" X="0" Y="0" Width="1920" Height="1080"/>
+   <AllowResize>False</AllowResize>
+   <ShowHeader>False</ShowHeader>
+   <ShowEnableButton>True</ShowEnableButton>
+   <Collapsed>False</Collapsed>
+   <Disabled>False</Disabled>
+  </Frame>
+  <Frame Caption="Страница 3">
+   <Appearance>
+    <Font>Roboto Condensed,16,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
+   </Appearance>
+   <WindowState Visible="True" X="0" Y="0" Width="1920" Height="1080"/>
+   <AllowResize>False</AllowResize>
+   <ShowHeader>False</ShowHeader>
+   <ShowEnableButton>True</ShowEnableButton>
+   <Collapsed>False</Collapsed>
+   <Disabled>False</Disabled>
+  </Frame>
+  <Frame Caption="Страница 4">
+   <Appearance>
+    <Font>Roboto Condensed,16,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
+   </Appearance>
+   <WindowState Visible="True" X="0" Y="0" Width="1920" Height="1080"/>
+   <AllowResize>False</AllowResize>
+   <ShowHeader>False</ShowHeader>
+   <ShowEnableButton>True</ShowEnableButton>
+   <Collapsed>False</Collapsed>
+   <Disabled>False</Disabled>
+  </Frame>
+ </VirtualConsole>
+</Workspace>
