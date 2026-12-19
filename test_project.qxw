@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE Workspace>
-<Workspace xmlns="http://www.qlcplus.org/Workspace" CurrentWindow="FIXANDFUNC">
+<Workspace xmlns="http://www.qlcplus.org/Workspace" CurrentWindow="VC">
  <Creator>
   <Name>Q Light Controller Plus</Name>
   <Version>5.3.1</Version>
@@ -8,7 +8,7 @@
  </Creator>
  <Engine>
   <InputOutputMap>
-   <BeatGenerator BeatType="Internal" BPM="120"/>
+   <BeatGenerator BeatType="Internal" BPM="184"/>
    <NetworkServer Type="Native" AutoStart="False" Name="QLC+_C0A8586F" Password=""/>
    <Universe Name="Universe 1" ID="0"/>
    <Universe Name="Universe 2" ID="1"/>
@@ -510,6 +510,12 @@
    <ShowEnableButton>True</ShowEnableButton>
    <Collapsed>False</Collapsed>
    <Disabled>False</Disabled>
+   <AudioTriggers BarsNumber="16" Caption="Audio Trigger 1" ID="0">
+    <WindowState Visible="True" X="32" Y="16" Width="272" Height="272"/>
+    <Appearance>
+     <Font>Roboto Condensed,27,-1,5,700,0,0,0,0,0,0,0,0,0,0,1</Font>
+    </Appearance>
+   </AudioTriggers>
   </Frame>
   <Frame Caption="Страница 2">
    <Appearance>

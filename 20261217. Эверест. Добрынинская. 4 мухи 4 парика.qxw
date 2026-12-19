@@ -10,9 +10,7 @@
   <InputOutputMap>
    <BeatGenerator BeatType="Internal" BPM="75"/>
    <NetworkServer Type="Native" AutoStart="False" Name="QLC+_C0A8586F" Password=""/>
-   <Universe Name="Universe 1" ID="0">
-    <Output Plugin="DMX USB" Name="None" UID="None" Line="0"/>
-   </Universe>
+   <Universe Name="Universe 1" ID="0"/>
    <Universe Name="Universe 2" ID="1"/>
    <Universe Name="Universe 3" ID="2"/>
    <Universe Name="Universe 4" ID="3"/>
@@ -548,20 +546,20 @@
     <ShowEnableButton>True</ShowEnableButton>
     <Collapsed>False</Collapsed>
     <Disabled>False</Disabled>
-    <Button Caption="PAR strob" ID="36">
-     <WindowState Visible="True" X="11" Y="107" Width="67" Height="67"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="31"/>
-     <Action Override="1" ForceLTP="0">Flash</Action>
-    </Button>
     <Button Caption="Муха строб" ID="17">
      <WindowState Visible="True" X="11" Y="35" Width="67" Height="67"/>
      <Appearance>
       <BackgroundColor>4282664004</BackgroundColor>
      </Appearance>
      <Function ID="12"/>
+     <Action Override="1" ForceLTP="0">Flash</Action>
+    </Button>
+    <Button Caption="PAR strob" ID="36">
+     <WindowState Visible="True" X="11" Y="107" Width="67" Height="67"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="31"/>
      <Action Override="1" ForceLTP="0">Flash</Action>
     </Button>
     <Button Caption="Строб всё (не работает) хз" ID="46">
@@ -580,6 +578,14 @@
     <ShowEnableButton>True</ShowEnableButton>
     <Collapsed>False</Collapsed>
     <Disabled>False</Disabled>
+    <Button Caption="PAR Чейзер fast" ID="35">
+     <WindowState Visible="True" X="83" Y="35" Width="67" Height="67"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="30"/>
+     <Action>Toggle</Action>
+    </Button>
     <Button Caption="PAR Чейзер такт" ID="47">
      <WindowState Visible="True" X="11" Y="107" Width="67" Height="67"/>
      <Appearance>
@@ -594,14 +600,6 @@
       <BackgroundColor>4282664004</BackgroundColor>
      </Appearance>
      <Function ID="29"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="PAR Чейзер fast" ID="35">
-     <WindowState Visible="True" X="83" Y="35" Width="67" Height="67"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="30"/>
      <Action>Toggle</Action>
     </Button>
     <Button Caption="PAR Чейзер 1/2 такта" ID="48">
@@ -620,52 +618,12 @@
     <ShowEnableButton>True</ShowEnableButton>
     <Collapsed>False</Collapsed>
     <Disabled>False</Disabled>
-    <Button Caption="Муха филолетовый" ID="11">
-     <WindowState Visible="True" X="83" Y="177" Width="67" Height="67"/>
+    <Button Caption="Муха голубой" ID="5">
+     <WindowState Visible="True" X="11" Y="106" Width="67" Height="67"/>
      <Appearance>
       <BackgroundColor>4282664004</BackgroundColor>
      </Appearance>
-     <Function ID="6"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="Муха синий" ID="10">
-     <WindowState Visible="True" X="83" Y="106" Width="67" Height="67"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="2"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="Муха оранжевый" ID="9">
-     <WindowState Visible="True" X="83" Y="35" Width="67" Height="67"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="5"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="Муха жёлтый" ID="6">
-     <WindowState Visible="True" X="11" Y="177" Width="67" Height="67"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="4"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="Муха белый" ID="4">
-     <WindowState Visible="True" X="11" Y="35" Width="67" Height="67"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="3"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="Муха красный" ID="8">
-     <WindowState Visible="True" X="83" Y="249" Width="67" Height="67"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="0"/>
+     <Function ID="7"/>
      <Action>Toggle</Action>
     </Button>
     <Button Caption="Муха зелёный" ID="7">
@@ -676,12 +634,52 @@
      <Function ID="1"/>
      <Action>Toggle</Action>
     </Button>
-    <Button Caption="Муха голубой" ID="5">
-     <WindowState Visible="True" X="11" Y="106" Width="67" Height="67"/>
+    <Button Caption="Муха красный" ID="8">
+     <WindowState Visible="True" X="83" Y="249" Width="67" Height="67"/>
      <Appearance>
       <BackgroundColor>4282664004</BackgroundColor>
      </Appearance>
-     <Function ID="7"/>
+     <Function ID="0"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="Муха белый" ID="4">
+     <WindowState Visible="True" X="11" Y="35" Width="67" Height="67"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="3"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="Муха жёлтый" ID="6">
+     <WindowState Visible="True" X="11" Y="177" Width="67" Height="67"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="4"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="Муха оранжевый" ID="9">
+     <WindowState Visible="True" X="83" Y="35" Width="67" Height="67"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="5"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="Муха синий" ID="10">
+     <WindowState Visible="True" X="83" Y="106" Width="67" Height="67"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="2"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="Муха филолетовый" ID="11">
+     <WindowState Visible="True" X="83" Y="177" Width="67" Height="67"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="6"/>
      <Action>Toggle</Action>
     </Button>
    </SoloFrame>
@@ -692,44 +690,12 @@
     <ShowEnableButton>True</ShowEnableButton>
     <Collapsed>False</Collapsed>
     <Disabled>False</Disabled>
-    <Button Caption="PAR orange" ID="29">
-     <WindowState Visible="True" X="11" Y="178" Width="67" Height="67"/>
+    <Button Caption="PAR green" ID="27">
+     <WindowState Visible="True" X="11" Y="107" Width="67" Height="67"/>
      <Appearance>
       <BackgroundColor>4282664004</BackgroundColor>
      </Appearance>
-     <Function ID="23"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="PAR white" ID="31">
-     <WindowState Visible="True" X="11" Y="249" Width="67" Height="67"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="22"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="PAR red" ID="30">
-     <WindowState Visible="True" X="83" Y="178" Width="67" Height="67"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="19"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="PAR blue" ID="25">
-     <WindowState Visible="True" X="11" Y="35" Width="67" Height="67"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="21"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="PAR yellow" ID="32">
-     <WindowState Visible="True" X="83" Y="249" Width="67" Height="67"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="27"/>
+     <Function ID="20"/>
      <Action>Toggle</Action>
     </Button>
     <Button Caption="PAR light blue" ID="28">
@@ -740,12 +706,44 @@
      <Function ID="28"/>
      <Action>Toggle</Action>
     </Button>
-    <Button Caption="PAR green" ID="27">
-     <WindowState Visible="True" X="11" Y="107" Width="67" Height="67"/>
+    <Button Caption="PAR yellow" ID="32">
+     <WindowState Visible="True" X="83" Y="249" Width="67" Height="67"/>
      <Appearance>
       <BackgroundColor>4282664004</BackgroundColor>
      </Appearance>
-     <Function ID="20"/>
+     <Function ID="27"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="PAR blue" ID="25">
+     <WindowState Visible="True" X="11" Y="35" Width="67" Height="67"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="21"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="PAR red" ID="30">
+     <WindowState Visible="True" X="83" Y="178" Width="67" Height="67"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="19"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="PAR white" ID="31">
+     <WindowState Visible="True" X="11" Y="249" Width="67" Height="67"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="22"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="PAR orange" ID="29">
+     <WindowState Visible="True" X="11" Y="178" Width="67" Height="67"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="23"/>
      <Action>Toggle</Action>
     </Button>
     <Button Caption="PAR fiolete" ID="26">
