@@ -4,7 +4,7 @@
  <Creator>
   <Name>Q Light Controller Plus</Name>
   <Version>5.3.1</Version>
-  <Author>sam</Author>
+  <Author>Trim</Author>
  </Creator>
  <Engine>
   <InputOutputMap>
@@ -77,59 +77,59 @@
   <Palette ID="2" Type="Zoom" Name="Луч 20 градусов, 2 метра" Value="20"/>
   <Function ID="0" Type="Scene" Name="Муха красный">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="3">5,0,6,0,7,255,8,255,9,255,10,0,11,0,12,0,15,0,16,0</FixtureVal>
-   <FixtureVal ID="2">5,0,6,0,7,255,8,255,9,255,10,0,11,0,12,0,15,0,16,0</FixtureVal>
-   <FixtureVal ID="1">5,0,6,0,7,255,8,255,9,255,10,0,11,0,12,0,15,0,16,0</FixtureVal>
-   <FixtureVal ID="0">5,0,6,0,7,255,8,255,9,255,10,0,11,0,12,0,15,0,16,0</FixtureVal>
+   <FixtureVal ID="3">6,0,7,255,8,255,9,255,10,0,11,0,12,0,15,0,16,0</FixtureVal>
+   <FixtureVal ID="2">6,0,7,255,8,255,9,255,10,0,11,0,12,0,15,0,16,0</FixtureVal>
+   <FixtureVal ID="1">6,0,7,255,8,255,9,255,10,0,11,0,12,0,15,0,16,0</FixtureVal>
+   <FixtureVal ID="0">6,0,7,255,8,255,9,255,10,0,11,0,12,0,15,0,16,0</FixtureVal>
   </Function>
   <Function ID="1" Type="Scene" Name="Муха зелёный">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">5,0,6,0,7,255,8,255,9,0,10,255,11,0,12,0,15,0,16,0</FixtureVal>
-   <FixtureVal ID="1">5,0,6,0,7,255,8,255,9,0,10,255,11,0,12,0,15,0,16,0</FixtureVal>
-   <FixtureVal ID="2">5,0,6,0,7,255,8,255,9,0,10,255,11,0,12,0,15,0,16,0</FixtureVal>
-   <FixtureVal ID="3">5,0,6,0,7,255,8,255,9,0,10,255,11,0,12,0,15,0,16,0</FixtureVal>
+   <FixtureVal ID="0">6,0,7,255,8,255,9,0,10,255,11,0,12,0,15,0,16,0</FixtureVal>
+   <FixtureVal ID="1">6,0,7,255,8,255,9,0,10,255,11,0,12,0,15,0,16,0</FixtureVal>
+   <FixtureVal ID="2">6,0,7,255,8,255,9,0,10,255,11,0,12,0,15,0,16,0</FixtureVal>
+   <FixtureVal ID="3">6,0,7,255,8,255,9,0,10,255,11,0,12,0,15,0,16,0</FixtureVal>
   </Function>
   <Function ID="2" Type="Scene" Name="Муха синий">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">5,0,6,0,7,255,8,255,9,0,10,0,11,255,12,0,15,0,16,0</FixtureVal>
-   <FixtureVal ID="1">5,0,6,0,7,255,8,255,9,0,10,0,11,255,12,0,15,0,16,0</FixtureVal>
-   <FixtureVal ID="2">5,0,6,0,7,255,8,255,9,0,10,0,11,255,12,0,15,0,16,0</FixtureVal>
-   <FixtureVal ID="3">5,0,6,0,7,255,8,255,9,0,10,0,11,255,12,0,15,0,16,0</FixtureVal>
+   <FixtureVal ID="0">6,0,7,255,8,255,9,0,10,0,11,255,12,0,15,0,16,0</FixtureVal>
+   <FixtureVal ID="1">6,0,7,255,8,255,9,0,10,0,11,255,12,0,15,0,16,0</FixtureVal>
+   <FixtureVal ID="2">6,0,7,255,8,255,9,0,10,0,11,255,12,0,15,0,16,0</FixtureVal>
+   <FixtureVal ID="3">6,0,7,255,8,255,9,0,10,0,11,255,12,0,15,0,16,0</FixtureVal>
   </Function>
   <Function ID="3" Type="Scene" Name="Муха белый">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">5,0,6,0,7,255,8,255,9,0,10,0,11,0,12,255,15,0,16,0</FixtureVal>
-   <FixtureVal ID="1">5,0,6,0,7,255,8,255,9,0,10,0,11,0,12,255,15,0,16,0</FixtureVal>
-   <FixtureVal ID="2">5,0,6,0,7,255,8,255,9,0,10,0,11,0,12,255,15,0,16,0</FixtureVal>
-   <FixtureVal ID="3">5,0,6,0,7,255,8,255,9,0,10,0,11,0,12,255,15,0,16,0</FixtureVal>
+   <FixtureVal ID="0">6,0,7,255,8,255,9,0,10,0,11,0,12,255,15,0,16,0</FixtureVal>
+   <FixtureVal ID="1">6,0,7,255,8,255,9,0,10,0,11,0,12,255,15,0,16,0</FixtureVal>
+   <FixtureVal ID="2">6,0,7,255,8,255,9,0,10,0,11,0,12,255,15,0,16,0</FixtureVal>
+   <FixtureVal ID="3">6,0,7,255,8,255,9,0,10,0,11,0,12,255,15,0,16,0</FixtureVal>
   </Function>
   <Function ID="4" Type="Scene" Name="Муха жёлтый">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">5,0,6,0,7,255,8,255,9,255,10,164,11,0,12,0,15,0,16,0</FixtureVal>
-   <FixtureVal ID="1">5,0,6,0,7,255,8,255,9,255,10,164,11,0,12,0,15,0,16,0</FixtureVal>
-   <FixtureVal ID="2">5,0,6,0,7,255,8,255,9,255,10,164,11,0,12,0,15,0,16,0</FixtureVal>
-   <FixtureVal ID="3">5,0,6,0,7,255,8,255,9,255,10,164,11,0,12,0,15,0,16,0</FixtureVal>
+   <FixtureVal ID="0">6,0,7,255,8,255,9,255,10,164,11,0,12,0,15,0,16,0</FixtureVal>
+   <FixtureVal ID="1">6,0,7,255,8,255,9,255,10,164,11,0,12,0,15,0,16,0</FixtureVal>
+   <FixtureVal ID="2">6,0,7,255,8,255,9,255,10,164,11,0,12,0,15,0,16,0</FixtureVal>
+   <FixtureVal ID="3">6,0,7,255,8,255,9,255,10,164,11,0,12,0,15,0,16,0</FixtureVal>
   </Function>
   <Function ID="5" Type="Scene" Name="Муха оранжевый">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">5,0,6,0,7,255,8,255,9,255,10,71,11,0,12,0,15,0,16,0</FixtureVal>
-   <FixtureVal ID="1">5,0,6,0,7,255,8,255,9,255,10,71,11,0,12,0,15,0,16,0</FixtureVal>
-   <FixtureVal ID="2">5,0,6,0,7,255,8,255,9,255,10,71,11,0,12,0,15,0,16,0</FixtureVal>
-   <FixtureVal ID="3">5,0,6,0,7,255,8,255,9,255,10,71,11,0,12,0,15,0,16,0</FixtureVal>
+   <FixtureVal ID="0">6,0,7,255,8,255,9,255,10,71,11,0,12,0,15,0,16,0</FixtureVal>
+   <FixtureVal ID="1">6,0,7,255,8,255,9,255,10,71,11,0,12,0,15,0,16,0</FixtureVal>
+   <FixtureVal ID="2">6,0,7,255,8,255,9,255,10,71,11,0,12,0,15,0,16,0</FixtureVal>
+   <FixtureVal ID="3">6,0,7,255,8,255,9,255,10,71,11,0,12,0,15,0,16,0</FixtureVal>
   </Function>
   <Function ID="6" Type="Scene" Name="Муха филолетовый">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">5,0,6,0,7,255,8,255,9,255,10,0,11,255,12,0,15,0,16,0</FixtureVal>
-   <FixtureVal ID="1">5,0,6,0,7,255,8,255,9,255,10,0,11,255,12,0,15,0,16,0</FixtureVal>
-   <FixtureVal ID="2">5,0,6,0,7,255,8,255,9,255,10,0,11,255,12,0,15,0,16,0</FixtureVal>
-   <FixtureVal ID="3">5,0,6,0,7,255,8,255,9,255,10,0,11,255,12,0,15,0,16,0</FixtureVal>
+   <FixtureVal ID="0">6,0,7,255,8,255,9,255,10,0,11,255,12,0,15,0,16,0</FixtureVal>
+   <FixtureVal ID="1">6,0,7,255,8,255,9,255,10,0,11,255,12,0,15,0,16,0</FixtureVal>
+   <FixtureVal ID="2">6,0,7,255,8,255,9,255,10,0,11,255,12,0,15,0,16,0</FixtureVal>
+   <FixtureVal ID="3">6,0,7,255,8,255,9,255,10,0,11,255,12,0,15,0,16,0</FixtureVal>
   </Function>
   <Function ID="7" Type="Scene" Name="Муха голубой">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">5,0,6,0,7,255,8,255,9,0,10,0,11,255,12,114,15,0,16,0</FixtureVal>
-   <FixtureVal ID="1">5,0,6,0,7,255,8,255,9,0,10,0,11,255,12,114,15,0,16,0</FixtureVal>
-   <FixtureVal ID="2">5,0,6,0,7,255,8,255,9,0,10,0,11,255,12,114,15,0,16,0</FixtureVal>
-   <FixtureVal ID="3">5,0,6,0,7,255,8,255,9,0,10,0,11,255,12,114,15,0,16,0</FixtureVal>
+   <FixtureVal ID="0">6,0,7,255,8,255,9,0,10,0,11,255,12,114,15,0,16,0</FixtureVal>
+   <FixtureVal ID="1">6,0,7,255,8,255,9,0,10,0,11,255,12,114,15,0,16,0</FixtureVal>
+   <FixtureVal ID="2">6,0,7,255,8,255,9,0,10,0,11,255,12,114,15,0,16,0</FixtureVal>
+   <FixtureVal ID="3">6,0,7,255,8,255,9,0,10,0,11,255,12,114,15,0,16,0</FixtureVal>
   </Function>
   <Function ID="8" Type="Scene" Name="Муха. Калейдоскоп. Медленно">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -287,13 +287,11 @@
   </Function>
   <Function ID="16" Type="Scene" Name="Муха 1 на сцену">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,156,1,232,2,70,3,85,5,150</FixtureVal>
-   <Palette ID="2"/>
+   <FixtureVal ID="0">0,156,1,232,2,70,3,85</FixtureVal>
   </Function>
   <Function ID="17" Type="Scene" Name="Муха 2 на сцену">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="1">0,141,1,230,2,83,3,45,5,177</FixtureVal>
-   <Palette ID="2"/>
+   <FixtureVal ID="1">0,141,1,230,2,83,3,45</FixtureVal>
   </Function>
   <Function ID="18" Type="Scene" Name="Спикер. Сцена">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -379,13 +377,11 @@
   </Function>
   <Function ID="32" Type="Scene" Name="Муха 4 на сцену">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="3">0,36,1,229,2,79,3,199,5,177</FixtureVal>
-   <Palette ID="2"/>
+   <FixtureVal ID="3">0,36,1,229,2,79,3,199</FixtureVal>
   </Function>
   <Function ID="33" Type="Scene" Name="Муха 3 на сцену">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="2">0,5,1,218,2,74,3,212,4,0,5,150</FixtureVal>
-   <Palette ID="2"/>
+   <FixtureVal ID="2">0,5,1,218,2,74,3,212</FixtureVal>
   </Function>
   <Function ID="34" Type="Collection" Name="Мухи. Все на сцену">
    <Step Number="0">32</Step>
@@ -395,22 +391,22 @@
   </Function>
   <Function ID="35" Type="Scene" Name="Муха 1 перед сценой">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,93,1,217,2,201,3,73,5,150</FixtureVal>
+   <FixtureVal ID="0">0,93,1,217,2,201,3,73</FixtureVal>
    <Palette ID="2"/>
   </Function>
   <Function ID="36" Type="Scene" Name="Муха 2 перед сценой">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="1">0,190,1,230,2,56,3,45,5,158</FixtureVal>
+   <FixtureVal ID="1">0,190,1,230,2,56,3,45</FixtureVal>
    <Palette ID="2"/>
   </Function>
   <Function ID="37" Type="Scene" Name="Муха 3 перед сценой">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="2">0,140,1,215,2,94,3,212,4,0,5,150</FixtureVal>
+   <FixtureVal ID="2">0,140,1,215,2,94,3,212</FixtureVal>
    <Palette ID="2"/>
   </Function>
   <Function ID="38" Type="Scene" Name="Муха 4 перед сценой">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="3">0,144,1,229,2,70,3,199,5,177</FixtureVal>
+   <FixtureVal ID="3">0,144,1,229,2,70,3,199</FixtureVal>
    <Palette ID="2"/>
   </Function>
   <Function ID="39" Type="Collection" Name="Мухи. Все на танцпол">
@@ -509,15 +505,14 @@
    <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
    <ChannelStyle>0</ChannelStyle>
    <ValueStyle>0</ValueStyle>
-   <Grid Width="4" Height="3" Depth="2" Units="0" POV="1"/>
-   <StageItem>0</StageItem>
-   <FxItem ID="0" XPos="-397.868" YPos="3000" ZPos="1637.3"/>
-   <FxItem ID="1" XPos="-397.868" YPos="3000" ZPos="2000.94"/>
-   <FxItem ID="2" XPos="4091.82" YPos="3000" ZPos="1637.3"/>
-   <FxItem ID="3" XPos="4091.82" YPos="3000" ZPos="2000.94"/>
+   <Grid Width="4" Height="2" Depth="2" Units="0" POV="2"/>
+   <StageItem>1</StageItem>
+   <FxItem ID="0" XPos="23.418" YPos="1978.87" ZPos="1781.42"/>
+   <FxItem ID="1" XPos="34.5045" YPos="1978.87" ZPos="1553.79"/>
+   <FxItem ID="2" XPos="3659.45" YPos="1978.87" ZPos="1788.82"/>
+   <FxItem ID="3" XPos="3663.14" YPos="1978.87" ZPos="1579.65"/>
    <FxItem ID="4" XPos="1846.97" YPos="97.679" ZPos="2203.59" XRot="264" YRot="72"/>
    <LightEmitter Res="moving_head.dae" XPos="0" YPos="-0.258688" ZPos="-1.0764e-07"/>
-   <MeshItem ID="6" XPos="1000" YPos="-620" ZPos="0" XScale="2" YScale="0.38" Res="generic/cube.obj"/>
   </Monitor>
  </Engine>
  <VirtualConsole>
@@ -546,13 +541,13 @@
     <ShowEnableButton>True</ShowEnableButton>
     <Collapsed>False</Collapsed>
     <Disabled>False</Disabled>
-    <Button Caption="Муха строб" ID="17">
-     <WindowState Visible="True" X="11" Y="35" Width="67" Height="67"/>
+    <Button Caption="Строб всё (не работает) хз" ID="46">
+     <WindowState Visible="True" X="11" Y="178" Width="67" Height="67"/>
      <Appearance>
       <BackgroundColor>4282664004</BackgroundColor>
      </Appearance>
-     <Function ID="12"/>
-     <Action Override="1" ForceLTP="0">Flash</Action>
+     <Function ID="45"/>
+     <Action>Toggle</Action>
     </Button>
     <Button Caption="PAR strob" ID="36">
      <WindowState Visible="True" X="11" Y="107" Width="67" Height="67"/>
@@ -562,15 +557,127 @@
      <Function ID="31"/>
      <Action Override="1" ForceLTP="0">Flash</Action>
     </Button>
-    <Button Caption="Строб всё (не работает) хз" ID="46">
+    <Button Caption="Муха строб" ID="17">
+     <WindowState Visible="True" X="11" Y="35" Width="67" Height="67"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="12"/>
+     <Action Override="1" ForceLTP="0">Flash</Action>
+    </Button>
+   </Frame>
+   <SoloFrame Caption="Положение мухи" ID="19">
+    <WindowState Visible="True" X="0" Y="16" Width="120" Height="641"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>True</ShowHeader>
+    <ShowEnableButton>True</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <Button Caption="Мухи в потолок" ID="45">
+     <WindowState Visible="True" X="11" Y="487" Width="83" Height="83"/>
+     <Appearance>
+      <BackgroundColor>4278190080</BackgroundColor>
+     </Appearance>
+     <Function ID="44"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="Все мухи перед сценой" ID="38">
+     <WindowState Visible="True" X="16" Y="147" Width="92" Height="92"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="39"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="Мухи. 2 на сцену, 2 на танцпол" ID="39">
+     <WindowState Visible="True" X="16" Y="245" Width="92" Height="92"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="26"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="Все мухи на сцену" ID="37">
+     <WindowState Visible="True" X="16" Y="49" Width="92" Height="92"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="34"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="Мухи роятся 2" ID="16">
+     <WindowState Visible="True" X="23" Y="416" Width="67" Height="67"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="11"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="Мухи роятся" ID="15">
+     <WindowState Visible="True" X="23" Y="344" Width="67" Height="67"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="10"/>
+     <Action>Toggle</Action>
+    </Button>
+   </SoloFrame>
+   <SoloFrame Caption="Мухи. Поведение" ID="23">
+    <WindowState Visible="True" X="297" Y="11" Width="87" Height="472"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>True</ShowHeader>
+    <ShowEnableButton>True</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <Button Caption="Муха. Калейдоскоп. Медленно" ID="12">
      <WindowState Visible="True" X="11" Y="178" Width="67" Height="67"/>
      <Appearance>
       <BackgroundColor>4282664004</BackgroundColor>
      </Appearance>
-     <Function ID="45"/>
+     <Function ID="8"/>
      <Action>Toggle</Action>
     </Button>
-   </Frame>
+    <Button Caption="Мухи. Чейзер. Такт" ID="49">
+     <WindowState Visible="True" X="11" Y="321" Width="67" Height="67"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="48"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="Чейзер быстрый" ID="2">
+     <WindowState Visible="True" X="11" Y="107" Width="67" Height="67"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="14"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="Чейзер медленный" ID="18">
+     <WindowState Visible="True" X="11" Y="35" Width="67" Height="67"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="13"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="Мухи. Чейзер. 1/2 такта" ID="50">
+     <WindowState Visible="True" X="9" Y="392" Width="67" Height="67"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="49"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="Муха. Калейдоскоп. Быстро" ID="13">
+     <WindowState Visible="True" X="11" Y="249" Width="67" Height="67"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="9"/>
+     <Action>Toggle</Action>
+    </Button>
+   </SoloFrame>
    <SoloFrame Caption="PAR's поведение" ID="33">
     <WindowState Visible="True" X="487" Y="356" Width="166" Height="190"/>
     <AllowResize>True</AllowResize>
@@ -578,20 +685,20 @@
     <ShowEnableButton>True</ShowEnableButton>
     <Collapsed>False</Collapsed>
     <Disabled>False</Disabled>
-    <Button Caption="PAR Чейзер fast" ID="35">
-     <WindowState Visible="True" X="83" Y="35" Width="67" Height="67"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="30"/>
-     <Action>Toggle</Action>
-    </Button>
     <Button Caption="PAR Чейзер такт" ID="47">
      <WindowState Visible="True" X="11" Y="107" Width="67" Height="67"/>
      <Appearance>
       <BackgroundColor>4282664004</BackgroundColor>
      </Appearance>
      <Function ID="46"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="PAR Чейзер fast" ID="35">
+     <WindowState Visible="True" X="83" Y="35" Width="67" Height="67"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="30"/>
      <Action>Toggle</Action>
     </Button>
     <Button Caption="PAR Чейзер slow" ID="34">
@@ -690,6 +797,22 @@
     <ShowEnableButton>True</ShowEnableButton>
     <Collapsed>False</Collapsed>
     <Disabled>False</Disabled>
+    <Button Caption="PAR orange" ID="29">
+     <WindowState Visible="True" X="11" Y="178" Width="67" Height="67"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="23"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="PAR fiolete" ID="26">
+     <WindowState Visible="True" X="83" Y="35" Width="67" Height="67"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="24"/>
+     <Action>Toggle</Action>
+    </Button>
     <Button Caption="PAR green" ID="27">
      <WindowState Visible="True" X="11" Y="107" Width="67" Height="67"/>
      <Appearance>
@@ -738,135 +861,20 @@
      <Function ID="22"/>
      <Action>Toggle</Action>
     </Button>
-    <Button Caption="PAR orange" ID="29">
-     <WindowState Visible="True" X="11" Y="178" Width="67" Height="67"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="23"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="PAR fiolete" ID="26">
-     <WindowState Visible="True" X="83" Y="35" Width="67" Height="67"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="24"/>
-     <Action>Toggle</Action>
-    </Button>
    </SoloFrame>
-   <SoloFrame Caption="Мухи. Поведение" ID="23">
-    <WindowState Visible="True" X="297" Y="11" Width="87" Height="472"/>
-    <AllowResize>True</AllowResize>
-    <ShowHeader>True</ShowHeader>
-    <ShowEnableButton>True</ShowEnableButton>
-    <Collapsed>False</Collapsed>
-    <Disabled>False</Disabled>
-    <Button Caption="Мухи. Чейзер. 1/2 такта" ID="50">
-     <WindowState Visible="True" X="9" Y="392" Width="67" Height="67"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="49"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="Муха. Калейдоскоп. Быстро" ID="13">
-     <WindowState Visible="True" X="11" Y="249" Width="67" Height="67"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="9"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="Муха. Калейдоскоп. Медленно" ID="12">
-     <WindowState Visible="True" X="11" Y="178" Width="67" Height="67"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="8"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="Мухи. Чейзер. Такт" ID="49">
-     <WindowState Visible="True" X="11" Y="321" Width="67" Height="67"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="48"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="Чейзер быстрый" ID="2">
-     <WindowState Visible="True" X="11" Y="107" Width="67" Height="67"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="14"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="Чейзер медленный" ID="18">
-     <WindowState Visible="True" X="11" Y="35" Width="67" Height="67"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="13"/>
-     <Action>Toggle</Action>
-    </Button>
-   </SoloFrame>
-   <SoloFrame Caption="Положение мухи" ID="19">
-    <WindowState Visible="True" X="0" Y="16" Width="120" Height="641"/>
-    <AllowResize>True</AllowResize>
-    <ShowHeader>True</ShowHeader>
-    <ShowEnableButton>True</ShowEnableButton>
-    <Collapsed>False</Collapsed>
-    <Disabled>False</Disabled>
-    <Button Caption="Мухи. 2 на сцену, 2 на танцпол" ID="39">
-     <WindowState Visible="True" X="16" Y="245" Width="92" Height="92"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="26"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="Все мухи на сцену" ID="37">
-     <WindowState Visible="True" X="16" Y="49" Width="92" Height="92"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="34"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="Мухи роятся" ID="15">
-     <WindowState Visible="True" X="23" Y="344" Width="67" Height="67"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="10"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="Мухи роятся 2" ID="16">
-     <WindowState Visible="True" X="23" Y="416" Width="67" Height="67"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="11"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="Мухи в потолок" ID="45">
-     <WindowState Visible="True" X="11" Y="487" Width="83" Height="83"/>
-     <Appearance>
-      <BackgroundColor>4278190080</BackgroundColor>
-     </Appearance>
-     <Function ID="44"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="Все мухи перед сценой" ID="38">
-     <WindowState Visible="True" X="16" Y="147" Width="92" Height="92"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="39"/>
-     <Action>Toggle</Action>
-    </Button>
-   </SoloFrame>
+   <Slider Caption="Мухи. Zoom" ID="14" WidgetStyle="Slider" InvertedAppearance="false">
+    <WindowState Visible="True" X="780" Y="14" Width="88" Height="456"/>
+    <Appearance>
+     <BackgroundColor>4282664004</BackgroundColor>
+    </Appearance>
+    <SliderMode ValueDisplayStyle="Exact">Level</SliderMode>
+    <Level LowLimit="0" HighLimit="255" Value="144">
+     <Channel Fixture="0">5</Channel>
+     <Channel Fixture="1">5</Channel>
+     <Channel Fixture="2">5</Channel>
+     <Channel Fixture="3">5</Channel>
+    </Level>
+   </Slider>
   </Frame>
   <Frame Caption="Страница 2">
    <Appearance>
