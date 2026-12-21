@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE Workspace>
-<Workspace xmlns="http://www.qlcplus.org/Workspace" CurrentWindow="FIXANDFUNC">
+<Workspace xmlns="http://www.qlcplus.org/Workspace" CurrentWindow="VC">
  <Creator>
   <Name>Q Light Controller Plus</Name>
   <Version>5.3.1</Version>
@@ -106,6 +106,53 @@
    <Step Number="13" FadeIn="200" Hold="300" FadeOut="200">1</Step>
    <Step Number="14" FadeIn="200" Hold="300" FadeOut="200">0</Step>
   </Function>
+  <Function ID="16" Type="Scene" Name="LED BAR 2. Yandex.Browser 01">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255,4,255,5,123,6,0,7,0,8,0,9,0</FixtureVal>
+  </Function>
+  <Function ID="17" Type="Scene" Name="LED BAR 2. Yandex.Browser 02">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255,4,255,5,92,6,0,7,0,8,0,9,0</FixtureVal>
+  </Function>
+  <Function ID="18" Type="Scene" Name="LED BAR 2. Yandex.Browser 03">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255,4,255,5,0,6,0,7,0,8,0,9,0</FixtureVal>
+  </Function>
+  <Function ID="19" Type="Scene" Name="LED BAR 2. Yandex.Browser 04">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255,4,255,5,4,6,106,7,0,8,0,9,0</FixtureVal>
+  </Function>
+  <Function ID="20" Type="Scene" Name="LED BAR 2. Yandex.Browser 05">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255,4,255,5,0,6,255,7,0,8,0,9,0</FixtureVal>
+  </Function>
+  <Function ID="21" Type="Chaser" Name="Чейзер. Время. Yandex.Browser">
+   <Speed FadeIn="500" FadeOut="500" Duration="3000"/>
+   <Direction>Forward</Direction>
+   <RunOrder>PingPong</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="500" Hold="2500" FadeOut="500">16</Step>
+   <Step Number="1" FadeIn="500" Hold="2500" FadeOut="500">17</Step>
+   <Step Number="2" FadeIn="500" Hold="2500" FadeOut="500">18</Step>
+   <Step Number="3" FadeIn="500" Hold="2500" FadeOut="500">19</Step>
+   <Step Number="4" FadeIn="500" Hold="2500" FadeOut="500">20</Step>
+  </Function>
+  <Function ID="22" Type="Chaser" Name="Чейзер. Такт. Yandex.Browser">
+   <Tempo>Beats</Tempo>
+   <Speed FadeIn="500" FadeOut="500" Duration="5500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>PingPong</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="500" Hold="5000" FadeOut="500">16</Step>
+   <Step Number="1" FadeIn="500" Hold="5000" FadeOut="500">17</Step>
+   <Step Number="2" FadeIn="500" Hold="5000" FadeOut="500">18</Step>
+   <Step Number="3" FadeIn="500" Hold="5000" FadeOut="500">19</Step>
+   <Step Number="4" FadeIn="500" Hold="5000" FadeOut="500">20</Step>
+  </Function>
+  <Function ID="23" Type="Scene" Name="LED BAR 2. Strobe. Classic">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255,1,152,4,0,5,0,6,0,7,255,8,0,9,0</FixtureVal>
+  </Function>
   <Function ID="31" Type="Chaser" Name="Чейзер. Такт. Yandex. НБ">
    <Tempo>Beats</Tempo>
    <Speed FadeIn="500" FadeOut="500" Duration="1500"/>
@@ -152,24 +199,32 @@
    <ShowEnableButton>True</ShowEnableButton>
    <Collapsed>False</Collapsed>
    <Disabled>False</Disabled>
-   <Slider Caption="Общая яркость" ID="4" WidgetStyle="Slider" InvertedAppearance="false">
-    <WindowState Visible="True" X="14" Y="254" Width="76" Height="499"/>
-    <Appearance>
-     <BackgroundColor>4282664004</BackgroundColor>
-    </Appearance>
-    <SliderMode ValueDisplayStyle="Percentage">GrandMaster</SliderMode>
-    <Level LowLimit="0" HighLimit="255" Value="255"/>
-   </Slider>
-   <Button Caption="Strobe" ID="3">
-    <WindowState Visible="True" X="125" Y="14" Width="83" Height="83"/>
+   <Button Caption="Strobe НБ" ID="3">
+    <WindowState Visible="True" X="221" Y="14" Width="83" Height="83"/>
     <Appearance>
      <BackgroundColor>4282664004</BackgroundColor>
     </Appearance>
     <Function ID="32"/>
     <Action Override="1" ForceLTP="1">Flash</Action>
    </Button>
+   <Slider Caption="Общая яркость" ID="4" WidgetStyle="Slider" InvertedAppearance="false">
+    <WindowState Visible="True" X="16" Y="244" Width="88" Height="297"/>
+    <Appearance>
+     <BackgroundColor>4282664004</BackgroundColor>
+    </Appearance>
+    <SliderMode ValueDisplayStyle="Percentage">GrandMaster</SliderMode>
+    <Level LowLimit="0" HighLimit="255" Value="255"/>
+   </Slider>
+   <Button Caption="LED BAR 2. Strobe. Classic" ID="7">
+    <WindowState Visible="True" X="221" Y="101" Width="83" Height="83"/>
+    <Appearance>
+     <BackgroundColor>4282664004</BackgroundColor>
+    </Appearance>
+    <Function ID="23"/>
+    <Action Override="1" ForceLTP="1">Flash</Action>
+   </Button>
    <SoloFrame Caption="Соло Рамка 1" ID="0">
-    <WindowState Visible="True" X="14" Y="14" Width="102" Height="222"/>
+    <WindowState Visible="True" X="14" Y="14" Width="193" Height="221"/>
     <AllowResize>True</AllowResize>
     <ShowHeader>True</ShowHeader>
     <ShowEnableButton>True</ShowEnableButton>
@@ -181,6 +236,22 @@
       <BackgroundColor>4282664004</BackgroundColor>
      </Appearance>
      <Function ID="31"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="Чейзер. Такт. Yandex.Browser" ID="6">
+     <WindowState Visible="True" X="97" Y="127" Width="83" Height="83"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="22"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="Чейзер. Время. Yandex.Browser" ID="5">
+     <WindowState Visible="True" X="97" Y="38" Width="83" Height="83"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="21"/>
      <Action>Toggle</Action>
     </Button>
     <Button Caption="Чейзер. Время. Yandex. НБ" ID="1">
