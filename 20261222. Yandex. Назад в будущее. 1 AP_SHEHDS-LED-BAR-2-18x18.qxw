@@ -4,13 +4,17 @@
  <Creator>
   <Name>Q Light Controller Plus</Name>
   <Version>5.3.1</Version>
-  <Author>Trim</Author>
+  <Author>sam</Author>
  </Creator>
  <Engine>
   <InputOutputMap>
-   <BeatGenerator BeatType="Internal" BPM="120"/>
+   <BeatGenerator BeatType="Internal" BPM="240"/>
    <NetworkServer Type="Native" AutoStart="False" Name="QLC+_C0A85847" Password=""/>
-   <Universe Name="Universe 1" ID="0"/>
+   <Universe Name="Universe 1" ID="0">
+    <Output Plugin="DMX USB" Name="DMX PRO - DMX Output 1 - (S/N: a5483231)" UID="" Line="0">
+     <PluginParameters UniverseChannels="353"/>
+    </Output>
+   </Universe>
    <Universe Name="Universe 2" ID="1"/>
    <Universe Name="Universe 3" ID="2"/>
    <Universe Name="Universe 4" ID="3"/>
@@ -27,63 +31,63 @@
   </Fixture>
   <Function ID="0" Type="Scene" Name="LED BAR 2. Yandex. НБ 01">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,255,4,255,5,0,6,2,7,0,8,255,9,0</FixtureVal>
+   <FixtureVal ID="0">0,255,1,0,4,255,5,0,6,2,7,0,8,255,9,0</FixtureVal>
   </Function>
   <Function ID="1" Type="Scene" Name="LED BAR 2. Yandex. НБ 02">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,255,4,255,5,15,6,2,7,0,8,255,9,0</FixtureVal>
+   <FixtureVal ID="0">0,255,1,0,4,255,5,15,6,2,7,0,8,255,9,0</FixtureVal>
   </Function>
   <Function ID="2" Type="Scene" Name="LED BAR 2. Yandex. НБ 03">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,255,4,255,5,36,6,2,7,0,8,255,9,0</FixtureVal>
+   <FixtureVal ID="0">0,255,1,0,4,255,5,36,6,2,7,0,8,255,9,0</FixtureVal>
   </Function>
   <Function ID="3" Type="Scene" Name="LED BAR 2. Yandex. НБ 04">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,255,4,255,5,45,6,2,7,0,8,255,9,0</FixtureVal>
+   <FixtureVal ID="0">0,255,1,0,4,255,5,45,6,2,7,0,8,255,9,0</FixtureVal>
   </Function>
   <Function ID="4" Type="Scene" Name="LED BAR 2. Yandex. НБ 05">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,255,4,255,5,60,6,2,7,0,8,255,9,0</FixtureVal>
+   <FixtureVal ID="0">0,255,1,0,4,255,5,60,6,2,7,0,8,255,9,0</FixtureVal>
   </Function>
   <Function ID="5" Type="Scene" Name="LED BAR 2. Yandex. НБ 06">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,255,4,255,5,75,6,2,7,0,8,255,9,0</FixtureVal>
+   <FixtureVal ID="0">0,255,1,0,4,255,5,75,6,2,7,0,8,255,9,0</FixtureVal>
   </Function>
   <Function ID="6" Type="Scene" Name="LED BAR 2. Yandex. НБ 07">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,255,4,255,5,90,6,2,7,0,8,255,9,0</FixtureVal>
+   <FixtureVal ID="0">0,255,1,0,4,255,5,90,6,2,7,0,8,255,9,0</FixtureVal>
   </Function>
   <Function ID="7" Type="Scene" Name="LED BAR 2. Yandex. НБ 08">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,255,4,255,5,105,6,2,7,0,8,255,9,0</FixtureVal>
+   <FixtureVal ID="0">0,255,1,0,4,255,5,105,6,2,7,0,8,255,9,0</FixtureVal>
   </Function>
   <Function ID="8" Type="Scene" Name="LED BAR 2. Yandex. НБ 09">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,255,4,255,5,120,6,2,7,0,8,255,9,0</FixtureVal>
+   <FixtureVal ID="0">0,255,1,0,4,255,5,120,6,2,7,0,8,255,9,0</FixtureVal>
   </Function>
   <Function ID="9" Type="Scene" Name="LED BAR 2. Yandex. НБ 10">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,255,4,255,5,135,6,2,7,0,8,255,9,0</FixtureVal>
+   <FixtureVal ID="0">0,255,1,0,4,255,5,135,6,2,7,0,8,255,9,0</FixtureVal>
   </Function>
   <Function ID="10" Type="Scene" Name="LED BAR 2. Yandex. НБ 11">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,255,4,255,5,150,6,2,7,0,8,255,9,0</FixtureVal>
+   <FixtureVal ID="0">0,255,1,0,4,255,5,150,6,2,7,0,8,255,9,0</FixtureVal>
   </Function>
   <Function ID="11" Type="Scene" Name="LED BAR 2. Yandex. НБ 12">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,255,4,255,5,165,6,2,7,0,8,255,9,0</FixtureVal>
+   <FixtureVal ID="0">0,255,1,0,4,255,5,165,6,2,7,0,8,255,9,0</FixtureVal>
   </Function>
   <Function ID="12" Type="Scene" Name="LED BAR 2. Yandex. НБ 13">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,255,4,255,5,180,6,2,7,0,8,255,9,0</FixtureVal>
+   <FixtureVal ID="0">0,255,1,0,4,255,5,180,6,2,7,0,8,255,9,0</FixtureVal>
   </Function>
   <Function ID="13" Type="Scene" Name="LED BAR 2. Yandex. НБ 14">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,255,4,255,5,195,6,2,7,0,8,255,9,0</FixtureVal>
+   <FixtureVal ID="0">0,255,1,0,4,255,5,195,6,2,7,0,8,255,9,0</FixtureVal>
   </Function>
   <Function ID="14" Type="Scene" Name="LED BAR 2. Yandex. НБ 15">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,255,4,255,5,210,6,2,7,0,8,255,9,0</FixtureVal>
+   <FixtureVal ID="0">0,255,1,0,4,255,5,210,6,2,7,0,8,255,9,0</FixtureVal>
   </Function>
   <Function ID="15" Type="Chaser" Name="Чейзер. Время. Yandex. НБ">
    <Speed FadeIn="200" FadeOut="200" Duration="500"/>
@@ -108,23 +112,23 @@
   </Function>
   <Function ID="16" Type="Scene" Name="LED BAR 2. Yandex.Browser 01">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,255,4,255,5,123,6,0,7,0,8,0,9,0</FixtureVal>
+   <FixtureVal ID="0">0,255,1,0,4,255,5,123,6,0,7,0,8,0,9,0</FixtureVal>
   </Function>
   <Function ID="17" Type="Scene" Name="LED BAR 2. Yandex.Browser 02">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,255,4,255,5,92,6,0,7,0,8,0,9,0</FixtureVal>
+   <FixtureVal ID="0">0,255,1,0,4,255,5,92,6,0,7,0,8,0,9,0</FixtureVal>
   </Function>
   <Function ID="18" Type="Scene" Name="LED BAR 2. Yandex.Browser 03">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,255,4,255,5,0,6,0,7,0,8,0,9,0</FixtureVal>
+   <FixtureVal ID="0">0,255,1,0,4,255,5,0,6,0,7,0,8,0,9,0</FixtureVal>
   </Function>
   <Function ID="19" Type="Scene" Name="LED BAR 2. Yandex.Browser 04">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,255,4,255,5,4,6,106,7,0,8,0,9,0</FixtureVal>
+   <FixtureVal ID="0">0,255,1,0,4,255,5,4,6,106,7,0,8,0,9,0</FixtureVal>
   </Function>
   <Function ID="20" Type="Scene" Name="LED BAR 2. Yandex.Browser 05">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,255,4,255,5,0,6,255,7,0,8,0,9,0</FixtureVal>
+   <FixtureVal ID="0">0,255,1,0,4,255,5,0,6,255,7,0,8,0,9,0</FixtureVal>
   </Function>
   <Function ID="21" Type="Chaser" Name="Чейзер. Время. Yandex.Browser">
    <Speed FadeIn="500" FadeOut="500" Duration="3000"/>
@@ -152,6 +156,10 @@
   <Function ID="23" Type="Scene" Name="LED BAR 2. Strobe. Classic">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="0">0,255,1,152,4,0,5,0,6,0,7,255,8,0,9,0</FixtureVal>
+  </Function>
+  <Function ID="24" Type="Scene" Name="Strobe Off">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">1,0</FixtureVal>
   </Function>
   <Function ID="31" Type="Chaser" Name="Чейзер. Такт. Yandex. НБ">
    <Tempo>Beats</Tempo>
@@ -199,14 +207,6 @@
    <ShowEnableButton>True</ShowEnableButton>
    <Collapsed>False</Collapsed>
    <Disabled>False</Disabled>
-   <Button Caption="Strobe НБ" ID="3">
-    <WindowState Visible="True" X="221" Y="14" Width="83" Height="83"/>
-    <Appearance>
-     <BackgroundColor>4282664004</BackgroundColor>
-    </Appearance>
-    <Function ID="32"/>
-    <Action Override="1" ForceLTP="1">Flash</Action>
-   </Button>
    <Slider Caption="Общая яркость" ID="4" WidgetStyle="Slider" InvertedAppearance="false">
     <WindowState Visible="True" X="16" Y="244" Width="88" Height="297"/>
     <Appearance>
@@ -221,6 +221,14 @@
      <BackgroundColor>4282664004</BackgroundColor>
     </Appearance>
     <Function ID="23"/>
+    <Action Override="1" ForceLTP="1">Flash</Action>
+   </Button>
+   <Button Caption="Strobe НБ" ID="3">
+    <WindowState Visible="True" X="221" Y="14" Width="83" Height="83"/>
+    <Appearance>
+     <BackgroundColor>4282664004</BackgroundColor>
+    </Appearance>
+    <Function ID="32"/>
     <Action Override="1" ForceLTP="1">Flash</Action>
    </Button>
    <SoloFrame Caption="Соло Рамка 1" ID="0">
@@ -238,20 +246,22 @@
      <Function ID="31"/>
      <Action>Toggle</Action>
     </Button>
-    <Button Caption="Чейзер. Такт. Yandex.Browser" ID="6">
-     <WindowState Visible="True" X="97" Y="127" Width="83" Height="83"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="22"/>
-     <Action>Toggle</Action>
-    </Button>
     <Button Caption="Чейзер. Время. Yandex.Browser" ID="5">
      <WindowState Visible="True" X="97" Y="38" Width="83" Height="83"/>
      <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
+      <ForegroundColor>4278190335</ForegroundColor>
+      <BackgroundColor>4294940928</BackgroundColor>
      </Appearance>
      <Function ID="21"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="Чейзер. Такт. Yandex.Browser" ID="6">
+     <WindowState Visible="True" X="97" Y="127" Width="83" Height="83"/>
+     <Appearance>
+      <ForegroundColor>4278190335</ForegroundColor>
+      <BackgroundColor>4294940928</BackgroundColor>
+     </Appearance>
+     <Function ID="22"/>
      <Action>Toggle</Action>
     </Button>
     <Button Caption="Чейзер. Время. Yandex. НБ" ID="1">
@@ -274,6 +284,10 @@
    <ShowEnableButton>True</ShowEnableButton>
    <Collapsed>False</Collapsed>
    <Disabled>False</Disabled>
+   <CueList Caption="Чейзер. Такт. Yandex. НБ" ID="10">
+    <WindowState Visible="True" X="23" Y="23" Width="428" Height="523"/>
+    <Chaser>31</Chaser>
+   </CueList>
   </Frame>
   <Frame Caption="Страница 3">
    <Appearance>
