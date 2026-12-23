@@ -1,5 +1,5 @@
 # Локальная папка с приборами — не коммитить
 АП приборы/
 *.autosave.qxw
-test_project.qxw
+/tutorials/
 *.tmp
